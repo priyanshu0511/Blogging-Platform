@@ -117,6 +117,18 @@
       "date": "2025-12-10T16:30:00.000Z",
       "coverImage": "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg",
       "content": "Ethics form the backbone of trust in financial systems. With increased automation and complex instruments, ethical judgment plays a crucial role in decision-making. Short-term gains achieved through unethical practices often lead to long-term damage.\n\nProfessionals must prioritize transparency, integrity, and accountability. Strong ethical frameworks protect not only clients but also the credibility of the profession.\n\nIn an era of rapid change, ethics remain a constant guiding principle."
+    },
+    {
+      "id": "3236",
+      "title": "Hey, This is a new blog",
+      "description": "Hello",
+      "content": "I am just testing with this new blog",
+      "coverImage": "https://images.pexels.com/photos/20547556/pexels-photo-20547556.jpeg?_gl=1*1rssdsr*_ga*Njg0MDgzOTM1LjE3NjkwMTMxOTU.*_ga_8JE65Q40S6*czE3NjkwMTMxOTUkbzEkZzAkdDE3NjkwMTMxOTUkajYwJGwwJGgw",
+      "category": [
+        "Tech",
+        "Cartoon"
+      ],
+      "date": "2026-01-21T16:33:49.362Z"
     }
   ]
 }
